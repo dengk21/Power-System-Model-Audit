@@ -1,6 +1,8 @@
 # 报告交付与定级
 
-同时交付[极简简报](../assets/audit-brief.md)和[专业报告](../assets/audit-report.md)，共用本次检查数据与结论。简报链接专业报告；逐模型专业报告配同名 `_brief.md`。无问题时只写“本次已检查范围内未发现需处理问题，暂不需要改正”。新模型由 Agent 直接审计时也须交付两份。专业报告汇总全部入口、归因、数字与补全实文；`psaudit_write_audit_report`从本次entries/findings/witnesses/execution生成日期、数量与表格，并调用`psaudit_write_brief_report`生成简报，不内置案例结论。经审阅的数学解释留在适配器清单并绑定版本。原文修改已授权时记录实际变化，否则给候选；不额外开发JSON/HTML接口。
+同时交付[极简简报](../assets/audit-brief.md)和[专业报告](../assets/audit-report.md)，共用本次检查数据与结论。简报链接专业报告；逐模型专业报告配同名 `_brief.md`。仅在请求范围已完成且无问题时，处理建议写“本次已检查范围内未发现需处理问题，暂不需要改正”。新模型由 Agent 直接审计时也须交付两份。专业报告汇总全部入口、归因、数字与补全实文；`psaudit_write_audit_report`从本次entries/findings/witnesses/execution生成日期、数量与表格，并调用`psaudit_write_brief_report`生成简报，不内置案例结论。经审阅的数学解释留在适配器清单并绑定版本。原文修改已授权时记录实际变化，否则给候选；不额外开发JSON/HTML接口。
+
+对照两份报告逐入口核对范围。比如只审阅了储能状态递推式和实现，可写“已核对递推式与源码，未执行数值验算”。若还要求复算但缺少初始荷电状态，简报应列出待补初值，专业报告注明首时段残差无法计算。其他已验算的关系单独列出。
 
 ## 定级与来源
 

@@ -6,9 +6,9 @@
   "files": [
     {
       "path": "skills/power-system-model-audit/SKILL.md",
-      "sourceSha256": "c39ffdc43883eb2cae92e20fc2617fbfb3eb665b40b71b584885ba0e7143873e",
-      "packageSha256": "c39ffdc43883eb2cae92e20fc2617fbfb3eb665b40b71b584885ba0e7143873e",
-      "bytes": 5285
+      "sourceSha256": "e9bbb0b45a4ad12f5d217bc18ba411dcaa5480ac3e275cb916bb28b0c06107a4",
+      "packageSha256": "e9bbb0b45a4ad12f5d217bc18ba411dcaa5480ac3e275cb916bb28b0c06107a4",
+      "bytes": 5533
     },
     {
       "path": "skills/power-system-model-audit/agents/openai.yaml",
@@ -18,15 +18,15 @@
     },
     {
       "path": "skills/power-system-model-audit/assets/audit-brief.md",
-      "sourceSha256": "0915c60a43cd823ff5e949e7156789ef723d10f3c6fae267f39497493fc96a29",
-      "packageSha256": "0915c60a43cd823ff5e949e7156789ef723d10f3c6fae267f39497493fc96a29",
-      "bytes": 577
+      "sourceSha256": "88c2f0498f740e0882c134f42c0ed26f6540669c221714d85d14963e0fee4eca",
+      "packageSha256": "88c2f0498f740e0882c134f42c0ed26f6540669c221714d85d14963e0fee4eca",
+      "bytes": 735
     },
     {
       "path": "skills/power-system-model-audit/assets/audit-report.md",
-      "sourceSha256": "6cf97886d8580c3f3c0ca87772aafcbfd1cc2382ac859f175aa7a1fd7c98dc7e",
-      "packageSha256": "6cf97886d8580c3f3c0ca87772aafcbfd1cc2382ac859f175aa7a1fd7c98dc7e",
-      "bytes": 5220
+      "sourceSha256": "8c89f2a3b8255ae4f6b131c88497eacc514956723fbdd64f371bb926384193d6",
+      "packageSha256": "8c89f2a3b8255ae4f6b131c88497eacc514956723fbdd64f371bb926384193d6",
+      "bytes": 5553
     },
     {
       "path": "skills/power-system-model-audit/assets/pattern-card.md",
@@ -672,9 +672,9 @@
     },
     {
       "path": "skills/power-system-model-audit/references/reporting.md",
-      "sourceSha256": "1ee46ba6e0051e6e6707867281e8d6fa4d554a41c1e0b27564e6bb658f8f5887",
-      "packageSha256": "1ee46ba6e0051e6e6707867281e8d6fa4d554a41c1e0b27564e6bb658f8f5887",
-      "bytes": 2397
+      "sourceSha256": "cedd27b523e13015965aab68b34cdaf0a87431900ba0f7db69536c051880afd2",
+      "packageSha256": "cedd27b523e13015965aab68b34cdaf0a87431900ba0f7db69536c051880afd2",
+      "bytes": 2765
     },
     {
       "path": "skills/power-system-model-audit/references/resilience-source-map.json",
